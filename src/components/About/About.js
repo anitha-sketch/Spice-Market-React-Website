@@ -22,7 +22,7 @@ function About() {
 
           <Col md={6}>
 
-            <h2 className="about-title">Our Story</h2>
+            <h2 className="about-title">Our Brand Story</h2>
 
             <p className="about-text">
               SpiceKart brings authentic Indian spices directly from farmers
