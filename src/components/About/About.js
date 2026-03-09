@@ -1,6 +1,6 @@
 import { Container, Row, Col, Button } from "react-bootstrap";
 import "./About.css";
-import img from "../../assets/abt.jpg";
+import img from "../../assets/spice4.jpg";
 import { FaCheckCircle } from "react-icons/fa";
 
 function About() {
